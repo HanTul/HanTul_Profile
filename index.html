@@ -67,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Styles (bump ?v= on every deploy) -->
-    <link rel="stylesheet" href="css/style.css?v=20261207b">
+    <link rel="stylesheet" href="css/style.css?v=20261211">
 </head>
 <body>
     <a class="skip-link" href="#content" data-en="Skip to content" data-ko="본문으로 바로가기">Skip to content</a>
@@ -87,54 +87,45 @@
         </div>
 
         <div class="hero" id="about">
-            <div class="hero-main">
-                <div class="hero-id">
-                    <img class="avatar" src="images/HanTul_profile.png" alt="" width="56" height="56">
+            <div class="hero-identity">
+                <img class="avatar" src="images/HanTul_profile.png" alt="" width="56" height="56">
+                <div>
+                    <h1 class="hero-name">HanTul</h1>
+                    <p class="hero-role">Security Researcher · Bug Bounty Hunter</p>
                 </div>
-                <h1 class="hero-name">HanTul</h1>
-                <p class="hero-role" data-en="Security Researcher · Bug Bounty Hunter" data-ko="Security Researcher · Bug Bounty Hunter">Security Researcher · Bug Bounty Hunter</p>
-                <p class="hero-bio" data-en="Studying Web Security and hunting bugs, while researching LLM Security and AI Agents." data-ko="웹 보안을 공부하고 버그 바운티를 하며, LLM 보안과 AI Agent를 연구하고 있습니다.">Studying Web Security and hunting bugs, while researching LLM Security and AI Agents.</p>
-                <ul class="hero-focus" aria-label="Focus areas">
-                    <li>Web Security</li>
-                    <li>LLM &amp; Agent Security</li>
-                    <li>Vulnerability Research</li>
-                    <li>CTF</li>
-                </ul>
             </div>
 
-            <div class="status-panel" role="group" aria-label="Current status">
-                <div class="term-body">
-                    <dl class="term-list">
-                        <div class="term-row">
-                            <dt data-en="B.S." data-ko="학부">B.S.</dt>
-                            <dd>
-                                <span class="term-val" data-en="Korea Univ. · B.S. AI Cyber Security" data-ko="고려대학교 · 인공지능사이버보안학과">Korea Univ. · B.S. AI Cyber Security</span>
-                                <span class="term-meta" data-en="2023.03 – 2027.02 (expected graduation)" data-ko="2023.03 – 2027.02 졸업 예정">2023.03 – 2027.02 (expected graduation)</span>
-                            </dd>
-                        </div>
-                        <div class="term-row term-next">
-                            <dt data-en="M.S." data-ko="석사">M.S.</dt>
-                            <dd>
-                                <span class="term-val" data-en="Korea Univ. Graduate School · M.S. Cyber Security" data-ko="고려대학교 대학원 · 사이버보안 석사과정">Korea Univ. Graduate School · M.S. Cyber Security</span>
-                                <span class="term-meta" data-en="2027.03 – (admitted)" data-ko="2027.03 – 입학 예정">2027.03 – (admitted)</span>
-                            </dd>
-                        </div>
-                        <div class="term-row">
-                            <dt data-en="Lab" data-ko="연구실">Lab</dt>
-                            <dd>
-                                <span class="term-val" data-en="SeeCure Lab · Prof. Jungmin Kang" data-ko="SeeCure Lab · 강정민 교수님 연구실">SeeCure Lab · Prof. Jungmin Kang</span>
-                                <span class="term-meta" data-en="Undergraduate Researcher · 2025.09 –" data-ko="학부연구생 · 2025.09 –">Undergraduate Researcher · 2025.09 –</span>
-                            </dd>
-                        </div>
-                        <div class="term-row">
-                            <dt data-en="Club" data-ko="동아리">Club</dt>
-                            <dd>
-                                <span class="term-val" data-en="KUality · Vice President" data-ko="KUality · 부회장">KUality · Vice President</span>
-                                <span class="term-meta" data-en="Hacking Research Club · 2024.08 –" data-ko="해킹 연구 동아리 · 2024.08 –">Hacking Research Club · 2024.08 –</span>
-                            </dd>
-                        </div>
-                    </dl>
+            <dl class="hero-summary" aria-label="Profile summary / 프로필 요약">
+                <div class="summary-row">
+                    <dt>ROND</dt>
+                    <dd>
+                        <a class="summary-name" href="#rond" data-en="Research Officers for National Defense" data-ko="과학기술전문사관">Research Officers for National Defense</a>
+                        <span class="summary-detail" data-en="3rd Cohort Candidate (Master’s)" data-ko="3기 후보생 (석사)">3rd Cohort Candidate (Master’s)</span>
+                    </dd>
                 </div>
+                <div class="summary-row">
+                    <dt data-en="Education" data-ko="학력">Education</dt>
+                    <dd>
+                        <a class="summary-name" href="#education" data-en="Korea University, Sejong Campus" data-ko="고려대학교 세종캠퍼스">Korea University, Sejong Campus</a>
+                        <span class="summary-detail" data-en="AI Cyber Security" data-ko="인공지능사이버보안학과">AI Cyber Security</span>
+                    </dd>
+                </div>
+                <div class="summary-row">
+                    <dt data-en="Lab" data-ko="연구실">Lab</dt>
+                    <dd>
+                        <a class="summary-name" href="#affiliations">SeeCure Lab</a>
+                        <span class="summary-detail" data-en="Undergraduate Researcher" data-ko="학부연구생">Undergraduate Researcher</span>
+                    </dd>
+                </div>
+            </dl>
+
+            <div class="hero-intro">
+                <p class="hero-bio" data-en="Studying Web Security and hunting bugs, while researching LLM Security and AI Agents." data-ko="웹 보안을 공부하고 버그 바운티를 하며, LLM 보안과 AI Agent를 연구하고 있습니다.">Studying Web Security and hunting bugs, while researching LLM Security and AI Agents.</p>
+                <ul class="hero-focus" aria-label="Focus areas">
+                    <li>Web Application Security</li>
+                    <li>AI Security</li>
+                    <li>Vulnerability Research</li>
+                </ul>
             </div>
         </div>
     </header>
@@ -161,6 +152,13 @@
                     <h2 class="block-title" data-en="Affiliations" data-ko="소속">Affiliations</h2>
                 </div>
                 <div class="aff-list">
+                    <article class="card aff-card" id="rond">
+                        <div class="aff-head">
+                            <h3 class="aff-name" data-en="Research Officers for National Defense (ROND)" data-ko="과학기술전문사관">Research Officers for National Defense (ROND)</h3>
+                            <span class="aff-org" data-en="3rd Cohort Candidate (Master’s)" data-ko="3기 후보생 (석사)">3rd Cohort Candidate (Master’s)</span>
+                        </div>
+                        <p class="aff-date mono-date"><time datetime="2026-12-10">2026.12.10</time> <span data-en="Selected" data-ko="선발">Selected</span></p>
+                    </article>
                     <article class="card aff-card">
                         <div class="aff-head">
                             <h3 class="aff-name"><a href="https://seecure-lab.lovable.app/" target="_blank" rel="noopener">SeeCure Lab <span class="arr">↗</span></a></h3>
@@ -228,7 +226,7 @@
                     <p class="pending-meta"><span data-en="Undisclosed Vendor" data-ko="대상 비공개">Undisclosed Vendor</span> · <span data-en="CVSS Pending" data-ko="CVSS 미정">CVSS Pending</span></p>
                 </div>
                 <div class="pending-count">
-                    <strong>19</strong>
+                    <strong>13</strong>
                     <span data-en="Additional undisclosed findings" data-ko="추가 비공개 제보">Additional undisclosed findings</span>
                 </div>
             </div>
@@ -239,12 +237,47 @@
                     <span class="adv-category-year">2026</span>
                 </div>
                 <div class="vendor-grid">
-                    <article class="card vendor-card">
+                    <article class="card vendor-card vendor-card-wide">
                         <header class="vendor-head">
                             <h4 class="vendor-name">Adobe</h4>
-                            <span class="vendor-count">3 CVEs</span>
+                            <span class="vendor-count">10 CVEs</span>
                         </header>
                         <ul class="adv-list">
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140169" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140169</a>
+                                <span class="sev sev-high" title="ZDI CVSS base score">CVSS 7.8</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1241/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1241 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140158" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140158</a>
+                                <span class="sev sev-high" title="ZDI CVSS base score">CVSS 7.8</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1237/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1237 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140143" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140143</a>
+                                <span class="sev sev-high" title="ZDI CVSS base score">CVSS 7.8</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1231/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1231 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140140" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140140</a>
+                                <span class="sev sev-high" title="ZDI CVSS base score">CVSS 7.8</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1229/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1229 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140178" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140178</a>
+                                <span class="sev sev-low" title="ZDI CVSS base score">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1243/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1243 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140157" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140157</a>
+                                <span class="sev sev-low" title="ZDI CVSS base score">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1236/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1236 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-140146" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-140146</a>
+                                <span class="sev sev-low" title="ZDI CVSS base score">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-1232/" class="adv-report" target="_blank" rel="noopener">ZDI-26-1232 ↗</a>
+                            </li>
                             <li class="adv-row">
                                 <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80160" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-80160</a>
                                 <span class="sev sev-low">CVSS 3.3</span>
