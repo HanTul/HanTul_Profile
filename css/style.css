@@ -50,7 +50,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero-name { margin-top: 22px; font-size: clamp(52px, 7vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -.035em; }
 .hero-role { margin-top: 16px; font-size: 19px; font-weight: 500; color: var(--text); }
 .hero-bio { margin-top: 10px; max-width: 520px; font-size: 16px; color: var(--muted); }
-.hero-focus { margin-top: 18px; font: 400 13px/1.7 var(--mono); color: var(--text-2); }
+.hero-focus { display: flex; flex-wrap: wrap; row-gap: 2px; margin-top: 18px; font: 400 13px/1.7 var(--mono); color: var(--text-2); }
+.hero-focus li { white-space: nowrap; }
+.hero-focus li:not(:last-child)::after { content: "/"; margin: 0 10px; color: var(--muted); }
 
 /* Current status panel */
 .status-panel { min-width: 0; padding: 8px 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
