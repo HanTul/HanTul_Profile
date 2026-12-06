@@ -8,7 +8,7 @@
     <meta name="keywords" content="HanTul, security researcher, web security, bug bounty, CVE, LLM security, AI security, CTF">
     <meta name="author" content="HanTul">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#0f1513">
+    <meta name="theme-color" content="#0f1211">
     <link rel="canonical" href="https://hantul.kr/">
 
     <!-- Favicon -->
@@ -50,6 +50,10 @@
                 "url": "https://seecure-lab.lovable.app/"
             }
         ],
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Korea University"
+        },
         "sameAs": [
             "https://github.com/HanTul",
             "https://hantul.tistory.com"
@@ -63,336 +67,545 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Styles (bump ?v= on every deploy) -->
-    <link rel="stylesheet" href="css/style.css?v=20261206f">
+    <link rel="stylesheet" href="css/style.css?v=20261207a">
 </head>
 <body>
     <a class="skip-link" href="#content" data-en="Skip to content" data-ko="본문으로 바로가기">Skip to content</a>
 
-    <div class="page">
-        <!-- Sidebar -->
-        <header class="side" id="top">
-            <div class="side-main">
-                <div class="side-id">
-                    <img class="avatar" src="images/HanTul_profile.png" alt="" width="44" height="44">
-                    <div class="language-switch" role="group" aria-label="Language / 언어">
-                        <button class="lang-option active" type="button" data-lang="en" aria-pressed="true">EN</button>
-                        <span class="lang-sep" aria-hidden="true">/</span>
-                        <button class="lang-option" type="button" data-lang="ko" aria-pressed="false">KR</button>
-                    </div>
+    <header class="layout site-header" id="top">
+        <div class="masthead">
+            <a class="wordmark" href="#top" aria-label="HanTul home">hantul</a>
+            <div class="masthead-links">
+                <a href="https://github.com/HanTul" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
+                <a href="https://hantul.tistory.com" target="_blank" rel="noopener">Blog <span class="arr">↗</span></a>
+                <a href="mailto:bluevenus02@gmail.com">Contact <span class="arr">↗</span></a>
+                <div class="language-switch" role="group" aria-label="Language / 언어">
+                    <button class="lang-option active" type="button" data-lang="en" aria-pressed="true">EN</button>
+                    <button class="lang-option" type="button" data-lang="ko" aria-pressed="false">KR</button>
                 </div>
-                <h1 class="name"><a href="#top">HanTul</a></h1>
-                <p class="role" data-en="Security Researcher &amp; Bug Bounty Hunter" data-ko="보안 연구자 · 버그 바운티 헌터">Security Researcher &amp; Bug Bounty Hunter</p>
-                <p class="bio" data-en="Studying web security and hunting bugs, while researching LLM security and AI agents." data-ko="웹 보안을 공부하고 버그 바운티를 하며, LLM 보안과 AI Agent를 연구하고 있습니다.">Studying web security and hunting bugs, while researching LLM security and AI agents.</p>
+            </div>
+        </div>
 
-                <ul class="aff" aria-label="Affiliations">
-                    <li>
-                        <span class="aff-name" data-en="Korea University · AI Cyber Security" data-ko="고려대학교 인공지능사이버보안학과">Korea University · AI Cyber Security</span>
-                        <span class="aff-meta" data-en="B.S. · Graduating Feb 2027" data-ko="학사 · 2027년 2월 졸업 예정">B.S. · Graduating Feb 2027</span>
-                    </li>
-                    <li>
-                        <span class="aff-name" data-en="Korea University Graduate School · Cyber Security" data-ko="고려대학교 대학원 · 사이버보안">Korea University Graduate School · Cyber Security</span>
-                        <span class="aff-meta aff-meta-next" data-en="M.S. · Admitted, starting Mar 2027" data-ko="석사과정 · 2027년 3월 입학 예정">M.S. · Admitted, starting Mar 2027</span>
-                    </li>
-                    <li>
-                        <a class="aff-name" href="https://seecure-lab.lovable.app/" target="_blank" rel="noopener">SeeCure Lab <span class="arr">↗</span></a>
-                        <span class="aff-meta" data-en="Undergraduate Researcher · Prof. Jungmin Kang" data-ko="학부연구생 · 강정민 교수님 연구실">Undergraduate Researcher · Prof. Jungmin Kang</span>
-                    </li>
-                    <li>
-                        <span class="aff-name">KUality</span>
-                        <span class="aff-meta" data-en="Vice President · Hacking Research Club" data-ko="부회장 · 해킹 연구 동아리">Vice President · Hacking Research Club</span>
-                    </li>
-                </ul>
-
-                <nav class="section-nav" aria-label="Sections / 목차">
-                    <div class="nav-track">
-                        <a href="#cve" class="section-link" data-sec="cve"><span class="nav-line" aria-hidden="true"></span><span>CVE &amp; Bug Bounty</span></a>
-                        <a href="#awards" class="section-link" data-sec="awards"><span class="nav-line" aria-hidden="true"></span><span data-en="Awards" data-ko="수상">Awards</span></a>
-                        <a href="#research" class="section-link" data-sec="research"><span class="nav-line" aria-hidden="true"></span><span data-en="Research" data-ko="연구 과제">Research</span></a>
-                        <a href="#projects" class="section-link" data-sec="projects"><span class="nav-line" aria-hidden="true"></span><span data-en="Projects" data-ko="프로젝트">Projects</span></a>
-                        <a href="#education" class="section-link" data-sec="education"><span class="nav-line" aria-hidden="true"></span><span data-en="Education" data-ko="교육">Education</span></a>
-                        <a href="#activities" class="section-link" data-sec="activities"><span class="nav-line" aria-hidden="true"></span><span data-en="Activities" data-ko="활동">Activities</span></a>
-                    </div>
-                </nav>
+        <div class="hero" id="about">
+            <div class="hero-main">
+                <div class="hero-id">
+                    <img class="avatar" src="images/HanTul_profile.png" alt="" width="56" height="56">
+                </div>
+                <h1 class="hero-name">HanTul</h1>
+                <p class="hero-role" data-en="Security Researcher · Bug Bounty Hunter" data-ko="보안 연구자 · 버그 바운티 헌터">Security Researcher · Bug Bounty Hunter</p>
+                <p class="hero-bio" data-en="Studying Web Security and hunting bugs, while researching LLM Security and AI Agents." data-ko="웹 보안을 공부하고 버그 바운티를 하며, LLM 보안과 AI Agent를 연구하고 있습니다.">Studying Web Security and hunting bugs, while researching LLM Security and AI Agents.</p>
+                <p class="hero-focus">Web Security · LLM Security · AI Agents · CVE Research · CTF</p>
             </div>
 
-            <ul class="social">
-                <li><a href="https://github.com/HanTul" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a></li>
-                <li><a href="https://hantul.tistory.com" target="_blank" rel="noopener">Blog <span class="arr">↗</span></a></li>
-                <li><a href="mailto:bluevenus02@gmail.com">bluevenus02@gmail.com</a></li>
-            </ul>
-        </header>
+            <div class="status-panel" role="group" aria-label="Current status">
+                <div class="term-body">
+                    <dl class="term-list">
+                        <div class="term-row">
+                            <dt data-en="B.S." data-ko="학부">B.S.</dt>
+                            <dd>
+                                <span class="term-val" data-en="Korea Univ. · B.S. AI Cyber Security" data-ko="고려대학교 · 인공지능사이버보안학과">Korea Univ. · B.S. AI Cyber Security</span>
+                                <span class="term-meta" data-en="2023.03 – 2027.02 (expected graduation)" data-ko="2023.03 – 2027.02 졸업 예정">2023.03 – 2027.02 (expected graduation)</span>
+                            </dd>
+                        </div>
+                        <div class="term-row term-next">
+                            <dt data-en="M.S." data-ko="석사">M.S.</dt>
+                            <dd>
+                                <span class="term-val" data-en="Korea Univ. Graduate School · M.S. Cyber Security" data-ko="고려대학교 대학원 · 사이버보안 석사과정">Korea Univ. Graduate School · M.S. Cyber Security</span>
+                                <span class="term-meta" data-en="2027.03 – (admitted)" data-ko="2027.03 – 입학 예정">2027.03 – (admitted)</span>
+                            </dd>
+                        </div>
+                        <div class="term-row">
+                            <dt data-en="Lab" data-ko="연구실">Lab</dt>
+                            <dd>
+                                <span class="term-val" data-en="SeeCure Lab · Prof. Jungmin Kang" data-ko="SeeCure Lab · 강정민 교수님 연구실">SeeCure Lab · Prof. Jungmin Kang</span>
+                                <span class="term-meta" data-en="Undergraduate Researcher · 2025.09 –" data-ko="학부연구생 · 2025.09 –">Undergraduate Researcher · 2025.09 –</span>
+                            </dd>
+                        </div>
+                        <div class="term-row">
+                            <dt data-en="Club" data-ko="동아리">Club</dt>
+                            <dd>
+                                <span class="term-val" data-en="KUality · Vice President" data-ko="KUality · 부회장">KUality · Vice President</span>
+                                <span class="term-meta" data-en="Hacking Research Club · 2024.08 –" data-ko="해킹 연구 동아리 · 2024.08 –">Hacking Research Club · 2024.08 –</span>
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </header>
 
-        <!-- Content -->
-        <main class="main" id="content">
+    <nav class="section-nav" aria-label="Sections / 목차">
+        <div class="nav-track">
+            <a href="#affiliations" class="section-link" data-sec="affiliations"><span class="nav-num">01</span><span data-en="Affiliations" data-ko="소속">Affiliations</span></a>
+            <a href="#research" class="section-link" data-sec="research"><span class="nav-num">02</span><span data-en="Research" data-ko="연구 과제">Research</span></a>
+            <a href="#cve" class="section-link" data-sec="cve"><span class="nav-num">03</span><span>CVE &amp; Bug Bounty</span></a>
+            <a href="#awards" class="section-link" data-sec="awards"><span class="nav-num">04</span><span data-en="Awards" data-ko="수상">Awards</span></a>
+            <a href="#projects" class="section-link" data-sec="projects"><span class="nav-num">05</span><span data-en="Projects" data-ko="프로젝트">Projects</span></a>
+            <a href="#education" class="section-link" data-sec="education"><span class="nav-num">06</span><span data-en="Education" data-ko="교육">Education</span></a>
+            <a href="#activities" class="section-link" data-sec="activities"><span class="nav-num">07</span><span data-en="Activities" data-ko="활동">Activities</span></a>
+            <a href="#contact" class="section-link" data-sec="contact"><span class="nav-num">08</span><span data-en="Contact" data-ko="연락처">Contact</span></a>
+        </div>
+    </nav>
 
-            <!-- CVE & Bug Bounty -->
-            <section id="cve" class="block">
-                <h2 class="block-title">CVE &amp; Bug Bounty</h2>
-
-                <div class="item item-upcoming">
-                    <span class="item-date" data-en="Upcoming" data-ko="공개 예정">Upcoming</span>
-                    <div class="item-body">
-                        <a class="cve-id" href="https://www.cve.org/CVERecord?id=CVE-2026-65864" target="_blank" rel="noopener">CVE-2026-65864</a>
-                        <p class="item-note"><span data-en="Undisclosed vendor" data-ko="대상 비공개">Undisclosed vendor</span> · <span data-en="CVSS pending" data-ko="CVSS 미정">CVSS pending</span></p>
-                        <p class="item-note" data-en="19 more findings reported and awaiting disclosure." data-ko="이 외 19건 제보, 공개 대기 중.">19 more findings reported and awaiting disclosure.</p>
-                    </div>
+    <main class="layout content" id="content">
+        <div class="overview">
+            <!-- Affiliations -->
+            <section id="affiliations" class="block">
+                <div class="block-head">
+                    <span class="block-num">01</span>
+                    <h2 class="block-title" data-en="Affiliations" data-ko="소속">Affiliations</h2>
                 </div>
-
-                <div class="vendor">
-                    <span class="item-date">Adobe</span>
-                    <ul class="cve-list">
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80160" target="_blank" rel="noopener">CVE-2026-80160</a><span class="cve-score">CVSS 3.3</span><a class="cve-ref" href="https://www.zerodayinitiative.com/advisories/ZDI-26-659/" target="_blank" rel="noopener">ZDI-26-659 ↗</a></li>
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80162" target="_blank" rel="noopener">CVE-2026-80162</a><span class="cve-score">CVSS 3.3</span><a class="cve-ref" href="https://www.zerodayinitiative.com/advisories/ZDI-26-660/" target="_blank" rel="noopener">ZDI-26-660 ↗</a></li>
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-81978" target="_blank" rel="noopener">CVE-2026-81978</a><span class="cve-score">CVSS 3.3</span><a class="cve-ref" href="https://www.zerodayinitiative.com/advisories/ZDI-26-669/" target="_blank" rel="noopener">ZDI-26-669 ↗</a></li>
-                    </ul>
-                </div>
-                <div class="vendor">
-                    <span class="item-date">Apple</span>
-                    <ul class="cve-list">
-                        <li><a class="cve-id" href="https://www.cve.org/CVERecord?id=CVE-2026-112656" target="_blank" rel="noopener">CVE-2026-112656</a><span class="cve-score">CVSS 3.3</span><a class="cve-ref" href="https://www.zerodayinitiative.com/advisories/ZDI-26-831/" target="_blank" rel="noopener">ZDI-26-831 ↗</a></li>
-                    </ul>
-                </div>
-                <div class="vendor">
-                    <span class="item-date">GIMP</span>
-                    <ul class="cve-list">
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2026-42170" target="_blank" rel="noopener">CVE-2026-42170</a><span class="cve-score">CVSS 7.8</span><span class="cve-ref" data-en="Published" data-ko="공개 완료">Published</span></li>
-                    </ul>
-                </div>
-                <div class="vendor">
-                    <span class="item-date">Toss</span>
-                    <ul class="cve-list">
-                        <li><span class="cve-id cve-id-plain">TBB-26342</span><span class="cve-score" data-en="Bug Bounty" data-ko="버그바운티">Bug Bounty</span><a class="cve-ref" href="https://bugbounty.toss.im/ranking" target="_blank" rel="noopener" data-en="Hall of Fame ↗" data-ko="명예의 전당 ↗">Hall of Fame ↗</a></li>
-                        <li><span class="cve-id cve-id-plain">TBB-26350</span><span class="cve-score" data-en="Bug Bounty" data-ko="버그바운티">Bug Bounty</span><a class="cve-ref" href="https://bugbounty.toss.im/ranking" target="_blank" rel="noopener" data-en="Hall of Fame ↗" data-ko="명예의 전당 ↗">Hall of Fame ↗</a></li>
-                    </ul>
-                </div>
-                <div class="vendor">
-                    <span class="item-date">Kotaemon <span class="vendor-year">2025</span></span>
-                    <ul class="cve-list">
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2025-56526" target="_blank" rel="noopener">CVE-2025-56526</a><span class="cve-score">XSS</span><a class="cve-ref" href="https://github.com/HanTul/Kotaemon-CVE-2025-56526-56527-disclosure" target="_blank" rel="noopener">Report ↗</a></li>
-                        <li><a class="cve-id" href="https://nvd.nist.gov/vuln/detail/CVE-2025-56527" target="_blank" rel="noopener">CVE-2025-56527</a><span class="cve-score" data-en="Sensitive Data" data-ko="민감정보 노출">Sensitive Data</span><a class="cve-ref" href="https://github.com/HanTul/Kotaemon-CVE-2025-56526-56527-disclosure" target="_blank" rel="noopener">Report ↗</a></li>
-                    </ul>
-                </div>
-            </section>
-
-            <!-- Awards -->
-            <section id="awards" class="block">
-                <h2 class="block-title" data-en="Awards" data-ko="수상">Awards</h2>
-                <a class="item item-link" href="https://spot.wooribank.com/pot/Dream?withyou=BPPBC0035&amp;__STEP=1&amp;ARTICLE_ID=65286&amp;TITLE=&amp;pageNum=1" target="_blank" rel="noopener">
-                    <span class="item-date">2026.10</span>
-                    <div class="item-body">
-                        <h3 class="item-title"><span data-en="Best Award, 2nd Place" data-ko="최우수상 (2위)">Best Award, 2nd Place</span> <span class="arr">↗</span></h3>
-                        <p class="item-sub" data-en="6th Woori Bank WooriCON Mock Hacking Competition" data-ko="제6회 우리은행 모의해킹 경진대회 우리콘(WooriCON)">6th Woori Bank WooriCON Mock Hacking Competition</p>
-                        <p class="item-note" data-en="Hosted by Woori Bank &amp; Financial Security Institute" data-ko="우리은행·금융보안원 공동 주최">Hosted by Woori Bank &amp; Financial Security Institute</p>
-                    </div>
-                </a>
-                <div class="item">
-                    <span class="item-date">2026.08</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Best Award, NSR Director's Award" data-ko="최우수상 (국가보안기술연구소 소장상)">Best Award, NSR Director's Award</h3>
-                        <p class="item-sub" data-en="2026 Ethical Hacker Training (7th)" data-ko="2026년 윤리적 해커 양성(7기)">2026 Ethical Hacker Training (7th)</p>
-                        <p class="item-note" data-en="National Security Research Institute · Elite White-Hat Hacker &amp; Security Developer Training" data-ko="국가보안기술연구소 · 최정예 화이트 해커·보안개발자 양성 교육">National Security Research Institute · Elite White-Hat Hacker &amp; Security Developer Training</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <span class="item-date">2025.10</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Best Award, Junior Division" data-ko="최우수상 (3학년 부문)">Best Award, Junior Division</h3>
-                        <p class="item-sub" data-en="2nd AI Cyber Security Academic Festival" data-ko="제2회 인공지능사이버보안학과 학술제">2nd AI Cyber Security Academic Festival</p>
-                        <p class="item-note" data-en="LLM-based Web Vulnerability Scanner" data-ko="LLM 기반 웹 취약점 스캐너">LLM-based Web Vulnerability Scanner</p>
-                    </div>
+                <div class="aff-list">
+                    <article class="card aff-card">
+                        <div class="aff-head">
+                            <h3 class="aff-name"><a href="https://seecure-lab.lovable.app/" target="_blank" rel="noopener">SeeCure Lab <span class="arr">↗</span></a></h3>
+                            <span class="aff-org" data-en="Korea University · Prof. Jungmin Kang" data-ko="고려대학교 · 강정민 교수님 연구실">Korea University · Prof. Jungmin Kang</span>
+                        </div>
+                        <ol class="steps">
+                            <li class="step step-now">
+                                <span class="step-role" data-en="Undergraduate Researcher" data-ko="학부연구생">Undergraduate Researcher</span>
+                                <span class="badge badge-now" data-en="2025.09 ~ Present" data-ko="2025.09 ~ 현재">2025.09 ~ Present</span>
+                            </li>
+                        </ol>
+                    </article>
+                    <article class="card aff-card">
+                        <div class="aff-head">
+                            <h3 class="aff-name">KUality</h3>
+                            <span class="aff-org" data-en="Hacking Research Club · Dept. of AI Cyber Security" data-ko="인공지능사이버보안학과 해킹 연구 동아리">Hacking Research Club · Dept. of AI Cyber Security</span>
+                        </div>
+                        <ol class="steps">
+                            <li class="step step-now">
+                                <span class="step-role" data-en="Vice President" data-ko="부회장">Vice President</span>
+                                <span class="badge badge-now" data-en="2024.08 ~ Present" data-ko="2024.08 ~ 현재">2024.08 ~ Present</span>
+                            </li>
+                            <li class="step step-past">
+                                <span class="step-role" data-en="Member" data-ko="부원">Member</span>
+                                <span class="badge" data-en="2023" data-ko="2023">2023</span>
+                            </li>
+                        </ol>
+                    </article>
                 </div>
             </section>
 
             <!-- Research -->
             <section id="research" class="block">
-                <h2 class="block-title" data-en="Research" data-ko="연구 과제">Research</h2>
-                <div class="item">
-                    <span class="item-date">2025 – 2028</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="AI-Based Future Threat Scenario Prediction from Threat Actor Campaigns and Advanced Response Techniques Using MITRE D3FEND" data-ko="Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화 연구">AI-Based Future Threat Scenario Prediction from Threat Actor Campaigns and Advanced Response Techniques Using MITRE D3FEND</h3>
-                        <p class="item-sub" data-en="Research Participant · National Research Foundation of Korea (NRF)" data-ko="연구 참여 · 한국연구재단(NRF) 지원 과제">Research Participant · National Research Foundation of Korea (NRF)</p>
-                        <p class="item-tags">AI Security, Threat Intelligence, MITRE D3FEND</p>
-                    </div>
+                <div class="block-head">
+                    <span class="block-num">02</span>
+                    <h2 class="block-title" data-en="Research" data-ko="연구 과제">Research</h2>
                 </div>
+                <article class="card research-card">
+                    <p class="research-funder" data-en="NRF · National Research Foundation of Korea" data-ko="NRF · 한국연구재단">NRF · National Research Foundation of Korea</p>
+                    <h3 class="research-title" data-en="AI-Based Future Threat Scenario Prediction from Threat Actor Campaigns and Advanced Response Techniques Using MITRE D3FEND" data-ko="Threat Actor 캠페인 기반 미래 위협 시나리오 예측 AI 기술 및 MITRE D3FEND 기반 대응 기법 고도화 연구">AI-Based Future Threat Scenario Prediction from Threat Actor Campaigns and Advanced Response Techniques Using MITRE D3FEND</h3>
+                    <ul class="chips">
+                        <li data-en="AI Security" data-ko="AI 보안">AI Security</li>
+                        <li>Threat Intelligence</li>
+                        <li>MITRE D3FEND</li>
+                    </ul>
+                    <div class="research-meta">
+                        <span data-en="Research Participant" data-ko="연구 참여">Research Participant</span>
+                        <span class="mono-date">2025.09 ~ 2028</span>
+                    </div>
+                </article>
             </section>
+        </div>
 
-            <!-- Projects -->
-            <section id="projects" class="block">
+        <!-- CVE & Bug Bounty -->
+        <section id="cve" class="block">
+            <div class="block-head">
+                <span class="block-num">03</span>
+                <h2 class="block-title">CVE &amp; Bug Bounty</h2>
+            </div>
+
+            <div class="card pending-card">
+                <div class="pending-main">
+                    <p class="pending-label"><span data-en="Upcoming Disclosure" data-ko="공개 예정">Upcoming Disclosure</span></p>
+                    <a href="https://www.cve.org/CVERecord?id=CVE-2026-65864" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-65864</a>
+                    <p class="pending-meta"><span data-en="Undisclosed Vendor" data-ko="대상 비공개">Undisclosed Vendor</span> · <span data-en="CVSS Pending" data-ko="CVSS 미정">CVSS Pending</span></p>
+                </div>
+                <div class="pending-count">
+                    <strong>19</strong>
+                    <span data-en="Additional undisclosed findings" data-ko="추가 비공개 제보">Additional undisclosed findings</span>
+                </div>
+            </div>
+
+            <div class="adv-category">
+                <div class="adv-category-head">
+                    <h3 class="adv-category-title" data-en="Published &amp; Recognized" data-ko="공개 완료 / 인정">Published &amp; Recognized</h3>
+                    <span class="adv-category-year">2026</span>
+                </div>
+                <div class="vendor-grid">
+                    <article class="card vendor-card">
+                        <header class="vendor-head">
+                            <h4 class="vendor-name">Adobe</h4>
+                            <span class="vendor-count">3 CVEs</span>
+                        </header>
+                        <ul class="adv-list">
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80160" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-80160</a>
+                                <span class="sev sev-low">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-659/" class="adv-report" target="_blank" rel="noopener">ZDI-26-659 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-80162" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-80162</a>
+                                <span class="sev sev-low">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-660/" class="adv-report" target="_blank" rel="noopener">ZDI-26-660 ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-81978" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-81978</a>
+                                <span class="sev sev-low">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-669/" class="adv-report" target="_blank" rel="noopener">ZDI-26-669 ↗</a>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="card vendor-card">
+                        <header class="vendor-head">
+                            <h4 class="vendor-name">GIMP</h4>
+                            <span class="vendor-count">1 CVE</span>
+                        </header>
+                        <ul class="adv-list">
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-42170" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-42170</a>
+                                <span class="sev sev-high">CVSS 7.8</span>
+                                <span class="adv-report adv-status" data-en="Published" data-ko="공개 완료">Published</span>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="card vendor-card">
+                        <header class="vendor-head">
+                            <h4 class="vendor-name">Toss</h4>
+                            <span class="vendor-count" data-en="2 Reports" data-ko="2건 인정">2 Reports</span>
+                        </header>
+                        <ul class="adv-list">
+                            <li class="adv-row">
+                                <span class="adv-id">TBB-26342</span>
+                                <span class="sev sev-bb" data-en="Bug Bounty" data-ko="버그바운티">Bug Bounty</span>
+                                <a href="https://bugbounty.toss.im/ranking" class="adv-report" target="_blank" rel="noopener" data-en="Hall of Fame ↗" data-ko="명예의 전당 ↗">Hall of Fame ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <span class="adv-id">TBB-26350</span>
+                                <span class="sev sev-bb" data-en="Bug Bounty" data-ko="버그바운티">Bug Bounty</span>
+                                <a href="https://bugbounty.toss.im/ranking" class="adv-report" target="_blank" rel="noopener" data-en="Hall of Fame ↗" data-ko="명예의 전당 ↗">Hall of Fame ↗</a>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="card vendor-card">
+                        <header class="vendor-head">
+                            <h4 class="vendor-name">Apple</h4>
+                            <span class="vendor-count">1 CVE</span>
+                        </header>
+                        <ul class="adv-list">
+                            <li class="adv-row">
+                                <a href="https://www.cve.org/CVERecord?id=CVE-2026-112656" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2026-112656</a>
+                                <span class="sev sev-low">CVSS 3.3</span>
+                                <a href="https://www.zerodayinitiative.com/advisories/ZDI-26-831/" class="adv-report" target="_blank" rel="noopener">ZDI-26-831 ↗</a>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+
+            <div class="adv-category">
+                <div class="adv-category-head">
+                    <h3 class="adv-category-title" data-en="Archive" data-ko="아카이브">Archive</h3>
+                    <span class="adv-category-year">2025</span>
+                </div>
+                <div class="vendor-grid">
+                    <article class="card vendor-card">
+                        <header class="vendor-head">
+                            <h4 class="vendor-name">Kotaemon</h4>
+                            <span class="vendor-count">2 CVEs</span>
+                        </header>
+                        <ul class="adv-list">
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-56526" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2025-56526</a>
+                                <span class="sev sev-type">XSS</span>
+                                <a href="https://github.com/HanTul/Kotaemon-CVE-2025-56526-56527-disclosure" class="adv-report" target="_blank" rel="noopener">Report ↗</a>
+                            </li>
+                            <li class="adv-row">
+                                <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-56527" class="adv-id adv-id-link" target="_blank" rel="noopener">CVE-2025-56527</a>
+                                <span class="sev sev-type" data-en="Sensitive Data" data-ko="민감정보 노출">Sensitive Data</span>
+                                <a href="https://github.com/HanTul/Kotaemon-CVE-2025-56526-56527-disclosure" class="adv-report" target="_blank" rel="noopener">Report ↗</a>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awards -->
+        <section id="awards" class="block">
+            <div class="block-head">
+                <span class="block-num">04</span>
+                <h2 class="block-title" data-en="Awards" data-ko="수상">Awards</h2>
+            </div>
+            <div class="award-grid">
+                <a class="card card-link award-card" href="https://spot.wooribank.com/pot/Dream?withyou=BPPBC0035&amp;__STEP=1&amp;ARTICLE_ID=65286&amp;TITLE=&amp;pageNum=1" target="_blank" rel="noopener">
+                    <span class="mono-date">2026.10.21</span>
+                    <h3 class="award-title"><span data-en="Best Award" data-ko="최우수상">Best Award</span> <span class="award-place" data-en="2nd Place" data-ko="2위">2nd Place</span></h3>
+                    <p class="award-event"><span data-en="6th Woori Bank WooriCON Mock Hacking Competition" data-ko="제6회 우리은행 모의해킹 경진대회 우리콘(WooriCON)">6th Woori Bank WooriCON Mock Hacking Competition</span> <span class="arr">↗</span></p>
+                    <p class="award-note" data-en="Hosted by Woori Bank &amp; Financial Security Institute" data-ko="우리은행·금융보안원 공동 주최">Hosted by Woori Bank &amp; Financial Security Institute</p>
+                </a>
+                <article class="card award-card">
+                    <span class="mono-date">2026.08.27</span>
+                    <h3 class="award-title"><span data-en="Best Award" data-ko="최우수상">Best Award</span></h3>
+                    <p class="award-event" data-en="2026 Ethical Hacker Training (7th)" data-ko="2026년 윤리적 해커 양성(7기)">2026 Ethical Hacker Training (7th)</p>
+                    <p class="award-note" data-en="National Security Research Institute Director's Award" data-ko="국가보안기술연구소 소장상">National Security Research Institute Director's Award</p>
+                    <p class="award-note" data-en="Elite White-Hat Hacker &amp; Security Developer Training" data-ko="최정예 화이트 해커·보안개발자 양성 교육">Elite White-Hat Hacker &amp; Security Developer Training</p>
+                </article>
+                <article class="card award-card">
+                    <span class="mono-date">2025.10.31</span>
+                    <h3 class="award-title"><span data-en="Best Award" data-ko="최우수상">Best Award</span> <span class="award-place" data-en="Junior" data-ko="3학년">Junior</span></h3>
+                    <p class="award-event" data-en="2nd AI Cyber Security Academic Festival" data-ko="제2회 인공지능사이버보안학과 학술제">2nd AI Cyber Security Academic Festival</p>
+                    <p class="award-note" data-en="LLM-based Web Vulnerability Scanner" data-ko="LLM 기반 웹 취약점 스캐너">LLM-based Web Vulnerability Scanner</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="block">
+            <div class="block-head">
+                <span class="block-num">05</span>
                 <h2 class="block-title" data-en="Projects" data-ko="프로젝트">Projects</h2>
-                <div class="item">
-                    <span class="item-date">2026</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="A Gateway-Based Defense Methodology for Tool/MCP Calls to Strengthen AI IDE Security" data-ko="AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론">A Gateway-Based Defense Methodology for Tool/MCP Calls to Strengthen AI IDE Security</h3>
-                        <p class="item-note" data-en="Project Semester · 2026 Spring" data-ko="프로젝트학기제 · 2026-1학기">Project Semester · 2026 Spring</p>
-                        <p class="item-tags">AI Security, MCP, Gateway</p>
-                    </div>
-                </div>
-                <a class="item item-link" href="https://github.com/HanTul/WHS_Secure_Coding" target="_blank" rel="noopener">
-                    <span class="item-date">2025</span>
-                    <div class="item-body">
-                        <h3 class="item-title">Secondhand Marketplace <span class="arr">↗</span></h3>
-                        <p class="item-note" data-en="Secondhand trading site · WhiteHat School secure coding course" data-ko="화이트햇 스쿨 시큐어 코딩 강의 · 중고거래 사이트">Secondhand trading site · WhiteHat School secure coding course</p>
-                        <p class="item-tags">Secure Coding, Python, HTML/CSS/JS</p>
-                    </div>
+            </div>
+            <div class="project-grid">
+                <article class="card project-card project-featured">
+                    <span class="mono-date">2026</span>
+                    <h3 class="project-title" data-en="A Gateway-Based Defense Methodology for Tool/MCP Calls to Strengthen AI IDE Security" data-ko="AI IDE 보안 강화를 위한 Tool/MCP 호출 게이트웨이 기반 방어 방법론">A Gateway-Based Defense Methodology for Tool/MCP Calls to Strengthen AI IDE Security</h3>
+                    <p class="project-note" data-en="Project Semester · 2026 Spring" data-ko="프로젝트학기제 · 2026-1학기">Project Semester · 2026 Spring</p>
+                    <ul class="chips">
+                        <li data-en="AI Security" data-ko="AI 보안">AI Security</li>
+                        <li>MCP</li>
+                        <li>Gateway</li>
+                    </ul>
+                </article>
+                <a class="card card-link project-card" href="https://github.com/HanTul/WHS_Secure_Coding" target="_blank" rel="noopener">
+                    <span class="mono-date">2025</span>
+                    <h3 class="project-title">Secondhand Marketplace <span class="arr">↗</span></h3>
+                    <p class="project-note" data-en="Secondhand trading site · WhiteHat School secure coding course" data-ko="화이트햇 스쿨 시큐어 코딩 강의 · 중고거래 사이트">Secondhand trading site · WhiteHat School secure coding course</p>
+                    <ul class="chips">
+                        <li data-en="Secure Coding" data-ko="시큐어 코딩">Secure Coding</li>
+                        <li>Python</li>
+                        <li>HTML/CSS/JS</li>
+                    </ul>
                 </a>
-                <div class="item">
-                    <span class="item-date">2025</span>
-                    <div class="item-body">
-                        <h3 class="item-title">LLM-Integrated Application Bug Hunting</h3>
-                        <p class="item-note" data-en="Bug hunting on LLM-integrated apps · WhiteHat School" data-ko="LLM 통합 애플리케이션 버그헌팅 · 화이트햇 스쿨">Bug hunting on LLM-integrated apps · WhiteHat School</p>
-                        <p class="item-tags">Bug Hunting, LLM</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <span class="item-date">2025</span>
-                    <div class="item-body">
-                        <h3 class="item-title">Encrypted Network Traffic Classification</h3>
-                        <p class="item-note" data-en="Capstone · ML classification of encrypted traffic (ML lead)" data-ko="캡스톤디자인 · 암호화 트래픽 ML 분류 (ML 담당)">Capstone · ML classification of encrypted traffic (ML lead)</p>
-                        <p class="item-tags">Machine Learning, Python</p>
-                    </div>
-                </div>
-                <a class="item item-link" href="https://github.com/Web-Programming-8/Web-programming" target="_blank" rel="noopener">
-                    <span class="item-date">2024</span>
-                    <div class="item-body">
-                        <h3 class="item-title">KO-Map <span class="arr">↗</span></h3>
-                        <p class="item-note" data-en="Korea map exploration site · web programming course" data-ko="웹 프로그래밍 강의 · 한국 지도 탐색 사이트">Korea map exploration site · web programming course</p>
-                        <p class="item-tags">HTML/CSS/JS, Python</p>
-                    </div>
+                <article class="card project-card">
+                    <span class="mono-date">2025</span>
+                    <h3 class="project-title">LLM-Integrated Application Bug Hunting</h3>
+                    <p class="project-note" data-en="LLM-integrated app bug hunting · WhiteHat School" data-ko="LLM 통합 애플리케이션 버그헌팅 · 화이트햇 스쿨">LLM-integrated app bug hunting · WhiteHat School</p>
+                    <ul class="chips">
+                        <li data-en="Bug Hunting" data-ko="버그 헌팅">Bug Hunting</li>
+                        <li>LLM</li>
+                    </ul>
+                </article>
+                <article class="card project-card">
+                    <span class="mono-date">2025</span>
+                    <h3 class="project-title">Encrypted Network Traffic Classification</h3>
+                    <p class="project-note" data-en="Capstone · ML classification of encrypted traffic (ML lead)" data-ko="캡스톤디자인 · 암호화 트래픽 ML 분류 (ML 담당)">Capstone · ML classification of encrypted traffic (ML lead)</p>
+                    <ul class="chips">
+                        <li data-en="Machine Learning" data-ko="머신러닝">Machine Learning</li>
+                        <li>Python</li>
+                    </ul>
+                </article>
+                <a class="card card-link project-card" href="https://github.com/Web-Programming-8/Web-programming" target="_blank" rel="noopener">
+                    <span class="mono-date">2024</span>
+                    <h3 class="project-title">KO-Map <span class="arr">↗</span></h3>
+                    <p class="project-note" data-en="Korea map exploration site · web programming course" data-ko="웹 프로그래밍 강의 · 한국 지도 탐색 사이트">Korea map exploration site · web programming course</p>
+                    <ul class="chips">
+                        <li data-en="Web Development" data-ko="웹 개발">Web Development</li>
+                        <li>HTML/CSS/JS</li>
+                        <li>Python</li>
+                    </ul>
                 </a>
-                <a class="item item-link" href="https://github.com/HanTul/KnockOn-Web" target="_blank" rel="noopener">
-                    <span class="item-date">2024</span>
-                    <div class="item-body">
-                        <h3 class="item-title">KnockOn Bootcamp Web <span class="arr">↗</span></h3>
-                        <p class="item-note" data-en="CRUD web app · KnockOn Bootcamp" data-ko="KnockOn 부트캠프 · CRUD 웹 애플리케이션">CRUD web app · KnockOn Bootcamp</p>
-                        <p class="item-tags">PHP, CSS</p>
-                    </div>
+                <a class="card card-link project-card" href="https://github.com/HanTul/KnockOn-Web" target="_blank" rel="noopener">
+                    <span class="mono-date">2024</span>
+                    <h3 class="project-title">KnockOn Bootcamp Web <span class="arr">↗</span></h3>
+                    <p class="project-note" data-en="CRUD web app · KnockOn Bootcamp" data-ko="KnockOn 부트캠프 · CRUD 웹 애플리케이션">CRUD web app · KnockOn Bootcamp</p>
+                    <ul class="chips">
+                        <li data-en="Web Development" data-ko="웹 개발">Web Development</li>
+                        <li>PHP</li>
+                        <li>CSS</li>
+                    </ul>
                 </a>
-                <a class="item item-link" href="https://github.com/HanTul/KUality-webhacking-study" target="_blank" rel="noopener">
-                    <span class="item-date">2023</span>
-                    <div class="item-body">
-                        <h3 class="item-title">KUality Web Hacking Study <span class="arr">↗</span></h3>
-                        <p class="item-note" data-en="Bulletin board for CRUD practice with Flask" data-ko="Flask CRUD 실습용 게시판">Bulletin board for CRUD practice with Flask</p>
-                        <p class="item-tags">Python, HTML</p>
-                    </div>
+                <a class="card card-link project-card" href="https://github.com/HanTul/KUality-webhacking-study" target="_blank" rel="noopener">
+                    <span class="mono-date">2023</span>
+                    <h3 class="project-title">KUality Web Hacking Study <span class="arr">↗</span></h3>
+                    <p class="project-note" data-en="Bulletin board for CRUD practice with Flask" data-ko="Flask CRUD 실습용 게시판">Bulletin board for CRUD practice with Flask</p>
+                    <ul class="chips">
+                        <li data-en="Web Development" data-ko="웹 개발">Web Development</li>
+                        <li>Python</li>
+                        <li>HTML</li>
+                    </ul>
                 </a>
-            </section>
+            </div>
+        </section>
 
-            <!-- Education -->
-            <section id="education" class="block">
+        <!-- Education -->
+        <section id="education" class="block">
+            <div class="block-head">
+                <span class="block-num">06</span>
                 <h2 class="block-title" data-en="Education" data-ko="교육">Education</h2>
-                <div class="item">
-                    <span class="item-date">2027.03 –</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Korea University Graduate School" data-ko="고려대학교 대학원">Korea University Graduate School</h3>
-                        <p class="item-sub" data-en="Master's Program in Cyber Security" data-ko="사이버보안 석사과정">Master's Program in Cyber Security</p>
-                        <p class="item-note item-note-next" data-en="Admitted · Starting March 2027" data-ko="합격 · 2027년 3월 입학 예정">Admitted · Starting March 2027</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <span class="item-date">2023 – 2027</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Korea University, Sejong Campus" data-ko="고려대학교 세종캠퍼스">Korea University, Sejong Campus</h3>
-                        <p class="item-sub" data-en="B.S., Department of AI Cyber Security" data-ko="인공지능사이버보안학과 학사 (23학번)">B.S., Department of AI Cyber Security</p>
-                        <p class="item-note" data-en="Class of 2023 · Expected graduation February 2027" data-ko="2027년 2월 졸업 예정">Class of 2023 · Expected graduation February 2027</p>
-                    </div>
-                </div>
+            </div>
 
-                <h3 class="sub-title" data-en="Training &amp; Certifications" data-ko="교육 이수 · 자격증">Training &amp; Certifications</h3>
-                <div class="item item-compact">
-                    <span class="item-date">2026.08</span>
-                    <div class="item-body">
-                        <h4 class="item-title" data-en="2026 Ethical Hacker Training (7th) · Cybersecurity Training Center" data-ko="2026년 윤리적 해커 양성(7기) · 사이버안보훈련센터">2026 Ethical Hacker Training (7th) · Cybersecurity Training Center</h4>
-                        <p class="item-note" data-en="Completed the full Elite White-Hat Hacker &amp; Security Developer program" data-ko="최정예 화이트 해커·보안개발자 양성 전 과정 수료">Completed the full Elite White-Hat Hacker &amp; Security Developer program</p>
+            <p class="sub-label" data-en="Academic" data-ko="학력">Academic</p>
+            <div class="degree-grid">
+                <article class="card degree-card degree-next">
+                    <div class="degree-top">
+                        <span class="badge badge-next" data-en="Admitted" data-ko="입학 예정">Admitted</span>
+                        <span class="mono-date">2027.03 ~</span>
                     </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2025.12</span>
-                    <div class="item-body">
-                        <h4 class="item-title">AWS Certified AI Practitioner</h4>
-                        <p class="item-note" data-en="Valid until 2028.12" data-ko="2028.12까지 유효">Valid until 2028.12</p>
+                    <h3 class="degree-school" data-en="Korea University Graduate School" data-ko="고려대학교 대학원">Korea University Graduate School</h3>
+                    <p class="degree-program" data-en="Master's Program in Cyber Security" data-ko="사이버보안 석사과정">Master's Program in Cyber Security</p>
+                </article>
+                <article class="card degree-card">
+                    <div class="degree-top">
+                        <span class="badge badge-now" data-en="Expected Graduation 2027.02" data-ko="2027.02 졸업 예정">Expected Graduation 2027.02</span>
+                        <span class="mono-date">2023.03 ~ 2027.02</span>
                     </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2025.09</span>
-                    <div class="item-body">
-                        <h4 class="item-title" data-en="WhiteHat School 3rd (Pre-BoB) · KITRI" data-ko="화이트햇 스쿨 3기 (Pre-BoB) · KITRI">WhiteHat School 3rd (Pre-BoB) · KITRI</h4>
-                        <p class="item-note" data-en="Next-Generation Security Leader Program, 2025.03 – 2025.09" data-ko="차세대 보안 리더 양성 프로그램, 2025.03 – 2025.09">Next-Generation Security Leader Program, 2025.03 – 2025.09</p>
-                    </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2025.02</span>
-                    <div class="item-body">
-                        <h4 class="item-title" data-en="ELITE WHITE HACKER Bootcamp 3rd · KnockOn" data-ko="ELITE WHITE HACKER Bootcamp 3기 · KnockOn">ELITE WHITE HACKER Bootcamp 3rd · KnockOn</h4>
-                        <p class="item-note" data-en="Finished in the top 7, 2024.11 – 2025.02" data-ko="TOP 7 수료, 2024.11 – 2025.02">Finished in the top 7, 2024.11 – 2025.02</p>
-                    </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2024.10</span>
-                    <div class="item-body">
-                        <h4 class="item-title" data-en="Start-Up K-Shield Jr. · KISEC" data-ko="Start-Up K-Shield Jr. · 한국정보보호교육센터(KISEC)">Start-Up K-Shield Jr. · KISEC</h4>
-                    </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2024.10</span>
-                    <div class="item-body">
-                        <h4 class="item-title" data-en="Web Vulnerability Inspection Practice · Jungbu InfoSec Center" data-ko="웹취약점 점검 실습 · 중부정보보호지원센터">Web Vulnerability Inspection Practice · Jungbu InfoSec Center</h4>
-                    </div>
-                </div>
-            </section>
+                    <h3 class="degree-school" data-en="Korea University, Sejong Campus" data-ko="고려대학교 세종캠퍼스">Korea University, Sejong Campus</h3>
+                    <p class="degree-program" data-en="B.S. in AI Cyber Security" data-ko="인공지능사이버보안학과 학사">B.S. in AI Cyber Security</p>
+                    <p class="degree-note" data-en="Class of 2023" data-ko="23학번">Class of 2023</p>
+                </article>
+            </div>
 
-            <!-- Activities -->
-            <section id="activities" class="block">
+            <p class="sub-label" data-en="Training" data-ko="교육 / 수료">Training</p>
+            <ul class="tl">
+                <li class="tl-item">
+                    <span class="mono-date">2026.07 ~ 2026.08</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="Cybersecurity Training Center · 2026 Ethical Hacker Training (7th)" data-ko="사이버안보훈련센터 · 2026년 윤리적 해커 양성(7기)">Cybersecurity Training Center · 2026 Ethical Hacker Training (7th)</h3>
+                        <p class="tl-note" data-en="Completed the full Elite White-Hat Hacker &amp; Security Developer training program" data-ko="최정예 화이트 해커·보안개발자 양성 전 과정 수료">Completed the full Elite White-Hat Hacker &amp; Security Developer training program</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2025.03 ~ 2025.09</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="KITRI · WhiteHat School 3rd (Pre-BoB)" data-ko="한국정보기술연구원 (KITRI) · 화이트햇 스쿨 3기 (Pre-BoB)">KITRI · WhiteHat School 3rd (Pre-BoB)</h3>
+                        <p class="tl-note" data-en="Next-Generation Security Leader Program" data-ko="차세대 보안 리더 양성 프로그램">Next-Generation Security Leader Program</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2024.11 ~ 2025.02</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="KnockOn · ELITE WHITE HACKER Bootcamp 3rd" data-ko="KnockOn · ELITE WHITE HACKER Bootcamp 3기">KnockOn · ELITE WHITE HACKER Bootcamp 3rd</h3>
+                        <p class="tl-note" data-en="TOP 7" data-ko="TOP 7 수료">TOP 7</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2024.10</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="KISEC · Start-Up K-Shield Jr." data-ko="한국정보보호교육센터 (KISEC) · Start-Up K-Shield Jr.">KISEC · Start-Up K-Shield Jr.</h3>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2024.10</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="Jungbu InfoSec Center · Web Vulnerability Inspection Practice" data-ko="중부정보보호지원센터 · 웹취약점 점검 실습">Jungbu InfoSec Center · Web Vulnerability Inspection Practice</h3>
+                    </div>
+                </li>
+            </ul>
+
+            <p class="sub-label" data-en="Certifications" data-ko="자격증">Certifications</p>
+            <ul class="tl">
+                <li class="tl-item">
+                    <span class="mono-date">2025.12</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title">AWS Certified AI Practitioner</h3>
+                        <p class="tl-note" data-en="Valid until 2028.12" data-ko="만료일 2028.12">Valid until 2028.12</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Activities -->
+        <section id="activities" class="block">
+            <div class="block-head">
+                <span class="block-num">07</span>
                 <h2 class="block-title" data-en="Activities" data-ko="활동">Activities</h2>
-                <div class="item item-compact">
-                    <span class="item-date">2026.10</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Smart City Web Vulnerability Assessment, Session 2" data-ko="스마트시티 웹 취약점 점검 과정 (2회차)">Smart City Web Vulnerability Assessment, Session 2</h3>
-                        <p class="item-note" data-en="Mini CTF Instructor" data-ko="미니 CTF 강사">Mini CTF Instructor</p>
+            </div>
+            <p class="sub-label" data-en="Teaching" data-ko="강의">Teaching</p>
+            <ul class="tl">
+                <li class="tl-item">
+                    <span class="mono-date">2026.10.13</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="Smart City Web Vulnerability Assessment (Session 2)" data-ko="스마트시티 웹 취약점 점검 과정 (2회차)">Smart City Web Vulnerability Assessment (Session 2)</h3>
+                        <p class="tl-note" data-en="Mini CTF Instructor" data-ko="미니 CTF 강사">Mini CTF Instructor</p>
                     </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2026.09</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="Smart City Web Vulnerability Assessment, Session 1" data-ko="스마트시티 웹 취약점 점검 과정 (1회차)">Smart City Web Vulnerability Assessment, Session 1</h3>
-                        <p class="item-note" data-en="Mini CTF Instructor" data-ko="미니 CTF 강사">Mini CTF Instructor</p>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2026.09.08</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="Smart City Web Vulnerability Assessment (Session 1)" data-ko="스마트시티 웹 취약점 점검 과정 (1회차)">Smart City Web Vulnerability Assessment (Session 1)</h3>
+                        <p class="tl-note" data-en="Mini CTF Instructor" data-ko="미니 CTF 강사">Mini CTF Instructor</p>
                     </div>
-                </div>
-                <a class="item item-compact item-link" href="https://www.ccnnews.co.kr/news/articleView.html?idxno=410179" target="_blank" rel="noopener">
-                    <span class="item-date">2026</span>
-                    <div class="item-body">
-                        <h3 class="item-title"><span data-en="HackTheon Sejong K–12 Cybersecurity Festival" data-ko="핵테온 세종 초·중·고 사이버보안 한마당">HackTheon Sejong K–12 Cybersecurity Festival</span> <span class="arr">↗</span></h3>
-                        <p class="item-note" data-en="CTF operations &amp; challenge development" data-ko="CTF 운영 및 문제 출제">CTF operations &amp; challenge development</p>
+                </li>
+            </ul>
+
+            <p class="sub-label" data-en="CTF Operations &amp; Challenge Development" data-ko="CTF 운영·문제 출제">CTF Operations &amp; Challenge Development</p>
+            <ul class="tl">
+                <li class="tl-item">
+                    <span class="mono-date">2026</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title"><a href="https://www.ccnnews.co.kr/news/articleView.html?idxno=410179" target="_blank" rel="noopener"><span data-en="HackTheon Sejong K–12 Cybersecurity Festival" data-ko="핵테온 세종 초·중·고 사이버보안 한마당">HackTheon Sejong K–12 Cybersecurity Festival</span> <span class="arr">↗</span></a></h3>
+                        <p class="tl-note" data-en="CTF Operations &amp; Challenge Development" data-ko="CTF 운영 및 문제 출제">CTF Operations &amp; Challenge Development</p>
                     </div>
-                </a>
-                <div class="item item-compact">
-                    <span class="item-date">2025</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="KCTF Jr. Challenge Development" data-ko="KCTF Jr. 문제 출제">KCTF Jr. Challenge Development</h3>
-                        <p class="item-note" data-en="Misc, 2 problems · Dept. of AI Cyber Security &amp; KUality" data-ko="Misc 2문제 · 인공지능사이버보안학과 &amp; KUality">Misc, 2 problems · Dept. of AI Cyber Security &amp; KUality</p>
-                        <p class="item-links"><a href="https://github.com/kuality/KCTF-jr-2025/tree/main/MISC" target="_blank" rel="noopener">KCTF Jr. repo ↗</a></p>
-                    </div>
-                </div>
-                <div class="item item-compact">
-                    <span class="item-date">2024</span>
-                    <div class="item-body">
-                        <h3 class="item-title" data-en="KCTF Jr. &amp; KCTF Challenge Development" data-ko="KCTF Jr. &amp; KCTF 문제 출제">KCTF Jr. &amp; KCTF Challenge Development</h3>
-                        <p class="item-note" data-en="Web (easy), 2 problems · Dept. of AI Cyber Security &amp; KUality" data-ko="Web(easy) 2문제 · 인공지능사이버보안학과 &amp; KUality">Web (easy), 2 problems · Dept. of AI Cyber Security &amp; KUality</p>
-                        <p class="item-links">
-                            <a href="https://github.com/HanTul/KUality_KCTF" target="_blank" rel="noopener">My repo ↗</a>
-                            <a href="https://github.com/kuality/KCTFjr_2024/tree/master/WEB" target="_blank" rel="noopener">KCTF Jr. repo ↗</a>
-                            <a href="https://github.com/kuality/KCTF-2024/tree/main/WEB" target="_blank" rel="noopener">KCTF repo ↗</a>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2025</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="KCTF Jr. Challenge Development" data-ko="KCTF Jr. 문제 출제">KCTF Jr. Challenge Development</h3>
+                        <p class="tl-note" data-en="Dept. of AI Cyber Security &amp; KUality · Misc, 2 problems" data-ko="인공지능사이버보안학과 &amp; KUality · Misc 2문제">Dept. of AI Cyber Security &amp; KUality · Misc, 2 problems</p>
+                        <p class="tl-links">
+                            <a href="https://github.com/kuality/KCTF-jr-2025/tree/main/MISC" target="_blank" rel="noopener">KCTF Jr. Repo ↗</a>
                         </p>
                     </div>
+                </li>
+                <li class="tl-item">
+                    <span class="mono-date">2024</span>
+                    <div class="tl-body">
+                        <h3 class="tl-title" data-en="KCTF Jr. &amp; KCTF Challenge Development" data-ko="KCTF Jr. &amp; KCTF 문제 출제">KCTF Jr. &amp; KCTF Challenge Development</h3>
+                        <p class="tl-note" data-en="Dept. of AI Cyber Security &amp; KUality · Web (easy), 2 problems" data-ko="인공지능사이버보안학과 &amp; KUality · Web(easy) 2문제">Dept. of AI Cyber Security &amp; KUality · Web (easy), 2 problems</p>
+                        <p class="tl-links">
+                            <a href="https://github.com/HanTul/KUality_KCTF" target="_blank" rel="noopener">My Repo ↗</a>
+                            <a href="https://github.com/kuality/KCTFjr_2024/tree/master/WEB" target="_blank" rel="noopener">KCTF Jr. Repo ↗</a>
+                            <a href="https://github.com/kuality/KCTF-2024/tree/main/WEB" target="_blank" rel="noopener">KCTF Repo ↗</a>
+                        </p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="block">
+            <div class="block-head">
+                <span class="block-num">08</span>
+                <h2 class="block-title" data-en="Contact" data-ko="연락처">Contact</h2>
+            </div>
+            <div class="card contact-card">
+                <div class="term-body">
+                    <ul class="contact-list">
+                        <li>
+                            <span class="c-label">email</span>
+                            <a href="mailto:bluevenus02@gmail.com">bluevenus02@gmail.com <span class="arr">↗</span></a>
+                        </li>
+                        <li>
+                            <span class="c-label">github</span>
+                            <a href="https://github.com/HanTul" target="_blank" rel="noopener">github.com/HanTul <span class="arr">↗</span></a>
+                        </li>
+                        <li>
+                            <span class="c-label">blog</span>
+                            <a href="https://hantul.tistory.com" target="_blank" rel="noopener">hantul.tistory.com <span class="arr">↗</span></a>
+                        </li>
+                    </ul>
                 </div>
-            </section>
+            </div>
 
             <footer class="footer">
-                <p data-en="Reach me at bluevenus02@gmail.com, or find me on GitHub and my blog." data-ko="연락은 bluevenus02@gmail.com 으로 주세요. GitHub과 블로그에서도 활동하고 있습니다.">Reach me at bluevenus02@gmail.com, or find me on GitHub and my blog.</p>
-                <p class="footer-meta">© 2026 HanTul</p>
+                <span>© 2026 HanTul</span>
+                <a href="#top" data-en="Back to top ↑" data-ko="맨 위로 ↑">Back to top ↑</a>
             </footer>
-        </main>
-    </div>
+        </section>
+    </main>
 
-    <script src="js/main.js?v=20261206f"></script>
+    <script src="js/main.js?v=20261207a"></script>
 </body>
 </html>
