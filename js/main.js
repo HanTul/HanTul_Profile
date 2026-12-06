@@ -1,5 +1,6 @@
 const languageButtons = [...document.querySelectorAll('.lang-option')];
 const nav = document.querySelector('.section-nav');
+const navTrack = nav.querySelector('.nav-track');
 const links = [...document.querySelectorAll('.section-link')];
 const sections = [...document.querySelectorAll('.content section[id]')];
 let preferredSection = location.hash.slice(1);
@@ -48,6 +49,19 @@ function updateActive() {
         if (active) link.setAttribute('aria-current', 'location');
         else link.removeAttribute('aria-current');
     });
+    revealActiveLink(current.id);
+}
+
+// On narrow screens the section links scroll sideways; keep the active one in view.
+let revealedSection = '';
+function revealActiveLink(id) {
+    if (id === revealedSection || !navTrack) return;
+    revealedSection = id;
+    if (navTrack.scrollWidth <= navTrack.clientWidth) return;
+    const link = links.find(item => item.dataset.sec === id);
+    if (!link) return;
+    const left = link.offsetLeft - navTrack.offsetLeft - (navTrack.clientWidth - link.offsetWidth) / 2;
+    navTrack.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
 }
 
 function updateNavigation() {
